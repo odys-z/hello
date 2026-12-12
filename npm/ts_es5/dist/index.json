@@ -1,0 +1,62 @@
+    [
+      {
+        "id": "res-01",
+        "title": "Spatial Audio Reference Guide",
+        "summary": "Acoustic room modeling, HRTF impulse notes, and binaural mixing presets.",
+        "url": "#spatial-audio",
+        "category": "Guides",
+        "tags": ["audio", "acoustics", "reference"],
+        "image": "../_static/splash.png",
+        "updatedAt": "2026-11-18"
+      },
+      {
+        "id": "res-02",
+        "title": "Telemetry Schema & Manifest Spec",
+        "summary": "Versioned JSON schemas, checksum rules, and release manifest conventions.",
+        "url": "#telemetry-schema",
+        "category": "Specs",
+        "tags": ["json", "schema", "manifest"],
+        "image": "https://developer.android.com/static/studio/images/run/dev-options-pixel_2x.png",
+        "updatedAt": "2026-12-02"
+      },
+      {
+        "id": "res-03",
+        "title": "Static Page Deployment Notes",
+        "summary": "Serving HTML, CSS, and JSON manifests over local HTTP or static hosts.",
+        "url": "#static-deploy",
+        "category": "Operations",
+        "tags": ["http", "static", "hosting"],
+        "image": "https://developer.android.com/static/studio/images/run/dev-options-color-scheme_2x.png",
+        "updatedAt": "2026-12-09"
+      },
+      {
+        "id": "res-04",
+        "title": "Legacy Browser Layout Checklist",
+        "summary": "Inline-block grids, float clearfixes, and ES5 XHR patterns for older WebKit.",
+        "url": "#legacy-layout",
+        "category": "Guides",
+        "tags": ["es5", "css", "compatibility"],
+        "image": "../_static/splash.png",
+        "updatedAt": "2026-12-10"
+      },
+      {
+        "id": "res-05",
+        "title": "Manifest Validation Rules",
+        "summary": "Required fields, category normalization, and safe string escaping guidelines.",
+        "url": "#manifest-rules",
+        "category": "Specs",
+        "tags": ["json", "validation", "security"],
+        "image": "../_static/splash.png",
+        "updatedAt": "2026-12-11"
+      },
+      {
+        "id": "res-06",
+        "title": "Local Dev Server Quickstart",
+        "summary": "Running a lightweight static file server to avoid file:// XHR restrictions.",
+        "url": "#local-server",
+        "category": "Operations",
+        "tags": ["server", "localhost", "workflow"],
+        "image": "../_static/splash.png",
+        "updatedAt": "2026-12-11"
+      }
+    ]

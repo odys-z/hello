@@ -1,15 +1,13 @@
 {
   "compilerOptions": {
-    "target": "ES2015",
-    "module": "ESNext",
-    "moduleResolution": "node",
+    "target": "ES2025",
+    "lib": ["DOM", "ES2025"],
+    "module": "ES2015",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "isolatedModules": true,
     "strict": true,
-    "esModuleInterop": true,
-    "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true,
-    "sourceMap": true,
-    "outDir": "./dist"
+    "noImplicitAny": true
   },
-  "include": ["src/**/*"],
-  "exclude": ["node_modules"]
+  "include": ["src/**/*"]
 }

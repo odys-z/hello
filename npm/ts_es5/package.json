@@ -3,14 +3,21 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "clean": "rm -rf dist/*.js",
+    "bundle": "webpack --config webpack.config.js",
+    "build": "npm run typecheck && npm run bundle"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "dependencies": {
+    "mustache": "^4.2.0"
+  },
   "devDependencies": {
-    "ts-loader": "^9.6.2",
+    "@babel/core": "^8.1.7",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.5",
+    "babel-loader": "^10.1.1",
     "typescript": "^7.0.2",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.3"
